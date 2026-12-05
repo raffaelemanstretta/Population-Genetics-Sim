@@ -1,5 +1,3 @@
-Plaintext
-
 matplotlib
 numpy
 streamlit
